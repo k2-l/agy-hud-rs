@@ -1,0 +1,22 @@
+{
+  "show_model": true,
+  "show_mode": true,
+  "show_cwd": true,
+  "show_git_branch": true,
+  "show_title": false,
+  "title_source": "title",
+  "title_max_columns": 24,
+  "title_priority": "low",
+  "show_agent_state": true,
+  "show_cost": true,
+  "show_icons": true,
+  "show_progress_bar": true,
+  "multiline": true,
+  "color": true,
+  "context_value": "percent",
+  "usage_value": "remaining",
+  "show_quota_labels": false,
+  "show_tokens": false,
+  "show_token_speed": false,
+  "debug": false
+}

@@ -1,0 +1,5 @@
+{
+  "name": "agy-hud-rs",
+  "version": "0.1.0",
+  "description": "Fast Rust status-line HUD for Antigravity CLI"
+}
